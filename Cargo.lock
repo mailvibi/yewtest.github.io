@@ -1295,6 +1295,7 @@ dependencies = [
  "spki",
  "time",
  "wasm-bindgen",
+ "wasm-bindgen-futures",
  "web-sys",
  "x509-cert",
  "yew",
